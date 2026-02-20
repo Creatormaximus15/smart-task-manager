@@ -1,0 +1,109 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    background: black;
+}
+.container_TASK{
+    width: 100%;
+    max-width: 540px;
+    background: #fff;
+    margin: 100px auto 20px;
+    padding: 40px 30px 70px;
+    border-radius: 20px;
+}
+.container_TASK h2{
+       color: rgb(14, 14, 14);
+    margin-bottom: 20px;
+    background-color: #fff;
+    font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.null{
+    color: black;
+    background-color: #fff;
+    flex: 1;
+    border: none;
+    border-radius: 4px;
+    background:rgb(112, 183, 193);
+    outline: none;
+    padding: 10px;
+}
+.taskmanager{
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 20px;
+    margin-bottom: 25px;
+}
+
+.taskmanager input{
+    color: black;
+    background-color: #fff;
+    flex: 1;
+    border: none;
+    border-radius: 30px;
+    background:rgb(192, 255, 140);
+    outline: none;
+    padding: 10px;
+}
+.Add{
+    color: black;
+    background-color: #fff;
+    border: none;
+    outline: none;
+    padding: 16px 50px;
+    background: rgb(255, 145, 1);
+    color: black;
+    cursor: pointer;
+    border-radius: 20px;
+    font-size: 16px; 
+}
+ul li{
+    color: black;
+    background-color: #fff;
+    list-style: none;
+    font-size: 17px;
+    user-select: none;
+    padding: 12px 8px 12px 50px;
+    position: relative;
+}
+ul li::before{
+    content: '';
+    position:absolute ;
+    background-image: url(images/unchecked.png);
+    background-size: cover;
+    height: 28px;
+    width:28px;
+    border-radius: 50%;
+    background-size: cover;
+    top:12px;
+    left: 8px;
+}
+.checked{
+    color: black;
+    text-decoration: line-through;
+}
+.checked::before{
+    background:url(images/checked.png);
+    background-size: cover;
+}
+span{
+    color: rgb(10, 10, 10);
+    background-color: #fff;
+}
+ul li span{
+    position: absolute;
+    right: 0;
+    top: 5px;
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 50%;
+}
+ul li span:hover{
+    background-color: rgb(219, 214, 214);
+}
